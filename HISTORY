@@ -3,6 +3,14 @@
 #
 #
 
+TAG: pwi-6-0-29-4
+DATE: 12/14/2026
+STAFF: jer
+wts2-1924/sprt-475 develop pwi summaries of HT samples annotated to either EMAPA/S or CL terms
+        added: pwi/static/app/edit/htsamplesummary/*
+	modified: pwi/static/app/edit/celltype/celltype_browser_content.html (added link to htsamplesummary)
+	modified: pwi/static/app/edit/emapa/emapa_browser_content.html (added link to htsamplesummary)
+
 TAG: pwi-6-0-29-3
 DATE: 10/26/2026
 STAFF: lec

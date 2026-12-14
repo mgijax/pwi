@@ -24,6 +24,7 @@
     'pwi.goannot',
     'pwi.gxd',
     'pwi.gxdindexsummary',
+    'pwi.htsamplesummary',
     'pwi.mgi',
     'pwi.image',
     'pwi.imagedetail',
@@ -68,6 +69,7 @@
   angular.module('pwi', ['ui.bootstrap', 'ui.bootstrap.tpls', 'angularSpinner','duScroll']);
   angular.module('pwi.gxd', ['formly', 'formlyBootstrap', 'ui.bootstrap', 'ui.bootstrap.tpls', 'ngResource', 'smart-table', 'naturalSortService', 'sortFilter', 'lrDragNDrop']);
   angular.module('pwi.gxdindexsummary', ['ngResource','ngSanitize']);
+  angular.module('pwi.htsamplesummary', ['ngResource','ngSanitize']);
   angular.module('pwi.actlogdb', ['ngResource']);
   angular.module('pwi.accessionsummary', ['ngResource']);
   angular.module('pwi.allele', ['ngResource']);

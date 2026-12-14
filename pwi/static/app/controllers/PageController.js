@@ -188,6 +188,7 @@
                     'pwi.gxd' :                         $scope.PWI_BASE_URL + 'edit/gxd',
                     'pwi.gxdassaysummary' :             $scope.PWI_BASE_URL + 'edit/assaysummary',
                     'pwi.gxdindexsummary' :             $scope.PWI_BASE_URL + 'edit/gxdindexsummary',
+                    'pwi.htsamplesummary' :             $scope.PWI_BASE_URL + 'edit/htsamplesummary',
                     'pwi.image' :                       $scope.PWI_BASE_URL + 'edit/image',
                     'pwi.imagedetail' :                 $scope.PWI_BASE_URL + 'edit/imagedetail',
                     'pwi.imagesummary' :                $scope.PWI_BASE_URL + 'edit/imagesummary',

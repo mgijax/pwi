@@ -151,7 +151,10 @@
 			  </dd>
             </dl>
                         <div id="detailLinks">
-                            <span class="resultsLink">
+                            <span ng-if="vm.selectedTerm.gxdhtSampleCount > 0" class="resultsLink">
+                                <a href="{{ url_for('pwi.htsamplesummary', {search:'celltype',key:vm.selectedTerm.termKey,term:vm.selectedTerm.term}) }}">{{vm.selectedTerm.gxdhtSampleCount}}</a> samples
+                            </span>
+                            <span ng-if="vm.selectedTerm.gxdhtSampleCount == 0" class="resultsLink">
                                 {{vm.selectedTerm.gxdhtSampleCount}} samples
                             </span>
                             <span class="resultsLink">

@@ -101,6 +101,7 @@ endpoints = {
         "directory" : "gxd",
     },
     "gxdindexsummary": {},
+    "htsamplesummary": {},
     "imagedetail": {},
     "imageGxd":  {
         "directory": "image",

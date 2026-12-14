@@ -162,8 +162,11 @@
 			  </dd>
 			</dl>
 			
-			<span class="resultsLink">
-			  	{{vm.termDetail.gxdhtSampleCount}} samples
+			<span ng-if="vm.termDetail.gxdhtSampleCount > 0" class="resultsLink">
+			    <a href="{{ url_for('pwi.htsamplesummary', {search:vm.termDetail.vocabName,key:vm.termDetail.termKey,term:vm.termDetail.term}) }}">{{vm.termDetail.gxdhtSampleCount}}</a> samples
+			</span>
+			<span ng-if="vm.termDetail.gxdhtSampleCount == 0" class="resultsLink">
+			    {{vm.termDetail.gxdhtSampleCount}} samples
 			</span>
 			
 			<span class="resultsLink">
