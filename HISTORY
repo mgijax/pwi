@@ -3,13 +3,18 @@
 #
 #
 
+TAG: pwi-6-0-29-5
 TAG: pwi-6-0-29-4
-DATE: 12/14/2026
+DATE: 12/15/2026
 STAFF: jer
 wts2-1924/sprt-475 develop pwi summaries of HT samples annotated to either EMAPA/S or CL terms
         added: pwi/static/app/edit/htsamplesummary/*
 	modified: pwi/static/app/edit/celltype/celltype_browser_content.html (added link to htsamplesummary)
 	modified: pwi/static/app/edit/emapa/emapa_browser_content.html (added link to htsamplesummary)
+wts2-1926/sprt-479 tweak piwi reference summary to display superscripts in the title properly
+	modified: /pwi/static/app/edit/referencesummary/referencesummary_content.html
+wts2-1925/sprt-480 Lit Triage module: add superscript explanation to help text
+	modified: pwi/static/app/edit/triage/help.html
 
 TAG: pwi-6-0-29-3
 DATE: 10/26/2026
