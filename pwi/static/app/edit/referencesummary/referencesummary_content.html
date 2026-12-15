@@ -47,7 +47,7 @@
 	    <a ng-if="ref.doiid" href="{{url_for('ext.Doi', ref.doiid) }}" target="_blank">{{ref.doiid}}</a>
 	    </td>
 	    <td>{{ref.referencetype}}</td>
-	    <td>{{ref.title}}</td>
+	    <td ng-bind-html="ref.title"></td>
 	    <td>{{ref.authors}}</td>
 	    <td>{{ref.journal}} <br/><br/> {{ref.vol}} </td>
 	    <td>{{ref.year}}</td>
