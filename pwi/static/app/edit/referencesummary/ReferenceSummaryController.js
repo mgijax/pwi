@@ -17,7 +17,6 @@
 			// resource APIs
                         ReferenceGetByMarkerAPI,
                         ReferenceGetByAlleleAPI,
-                        ReferenceGetByJnumsAPI,
 			ReferenceGetBySearchAPI,
 			// config
 			JAVA_API_URL,
